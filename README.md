@@ -27,3 +27,7 @@ GitHub Actions workflow:
 
 - File: `.github/workflows/syncHeptabaseImages.yml`
 - Required secret: `HEPTABASE_WHITEBOARD_ID`
+
+## Archived 2026-12-16
+
+Sync Heptabase Images workflow archived (dispatch a1a0a355): neither the current public site (yuku-huang.github.io) nor Quartz consumes heptabase-assets/manifest/data.with_local_images.json; images sync through the current publishing pipeline. Script kept for history.
